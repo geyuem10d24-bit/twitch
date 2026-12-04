@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{host}}:{{port}}/favorite"
+method: DELETE
+body:
+  type: json
+  content: |-
+    {
+        "favorite": {
+                "twitch_id": "366282939",
+                "title": "WCS WINTER Europe qualifier II: Luolis vs Hellraiser",
+                "url": "https://www.twitch.tv/videos/366282939",
+                "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/cf8f12b9daa4e2554818_divinesiatv_14772441901_5056332498//thumb/thumb366282939-480x480.jpg",
+                "broadcaster_name": "divinesiatv",
+                "game_id": "490422",
+                "item_type": "VIDEO"
+        }
+    }
+order: 3000

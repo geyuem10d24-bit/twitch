@@ -10,6 +10,7 @@ cloudResources:
     ../postman/collections/My Collection: 60200781-0c831953-fdc5-48e8-b614-2c6a655f7b38
     ../postman/collections/Game Controller: 6b1fb169-010a-461c-b4fa-2f036527c1c2
     ../postman/collections/Item Controller: e51da24a-cf25-460d-915a-09f5c5bb84e6
+    ../postman/collections/Favorite Controller: c57d84cf-9b06-42e0-9ce8-7c76b03a1fd5
   environments:
     ../postman/environments/Twitch Local.environment.yaml: 60200781-69fe4441-c1ff-4d04-8909-520747f4c3ce
     ../postman/environments/Twitch APIs.environment.yaml: 60200781-cb56dbd0-f3ca-4886-9162-eefecafa7fa6
