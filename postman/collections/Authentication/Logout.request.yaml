@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{host}}:{{port}}/logout"
+method: POST
+body:
+  type: json
+  content: ""
+order: 3000

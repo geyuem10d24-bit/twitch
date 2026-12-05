@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{host}}:{{port}}/register"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "username": "laioffer",
+        "password": "123456",
+        "first_name": "Eddy",
+        "last_name": "Yang"
+    }
+order: 1000

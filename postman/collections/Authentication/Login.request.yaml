@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{host}}:{{port}}/login"
+method: POST
+body:
+  type: urlencoded
+  content:
+    username: laioffer
+    password: "123456"
+order: 2000
