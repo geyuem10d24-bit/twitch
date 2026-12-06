@@ -12,6 +12,7 @@ cloudResources:
     ../postman/collections/Item Controller: e51da24a-cf25-460d-915a-09f5c5bb84e6
     ../postman/collections/Favorite Controller: c57d84cf-9b06-42e0-9ce8-7c76b03a1fd5
     ../postman/collections/Authentication: 57ec9d4d-c56d-4633-a457-65211e7502a1
+    ../postman/collections/Recommendation Controller: a50b4a02-45cc-4740-adfb-4cf17d7a4ede
   environments:
     ../postman/environments/Twitch Local.environment.yaml: 60200781-69fe4441-c1ff-4d04-8909-520747f4c3ce
     ../postman/environments/Twitch APIs.environment.yaml: 60200781-cb56dbd0-f3ca-4886-9162-eefecafa7fa6

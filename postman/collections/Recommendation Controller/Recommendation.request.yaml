@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{host}}:{{port}}/recommendation"
+method: GET
+order: 1000
