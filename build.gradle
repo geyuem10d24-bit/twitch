@@ -4,11 +4,9 @@ plugins {
     id 'io.spring.dependency-management' version '1.1.7'
 }
 
-
 group = 'com.laioffer'
 version = '0.0.1-SNAPSHOT'
 description = 'twitch'
-
 
 java {
     toolchain {
@@ -16,11 +14,9 @@ java {
     }
 }
 
-
 repositories {
     mavenCentral()
 }
-
 
 dependencyManagement {
     imports {
@@ -28,12 +24,8 @@ dependencyManagement {
     }
 }
 
-
-
-
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
-
 
     implementation 'org.springframework.boot:spring-boot-starter-security'
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
@@ -42,11 +34,12 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-data-jdbc'
     runtimeOnly 'com.mysql:mysql-connector-j'
 
+    implementation 'com.github.ben-manes.caffeine:caffeine:3.+'
+    implementation 'org.springframework.boot:spring-boot-starter-cache'
 
     testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
-
 
 tasks.named('test') {
     useJUnitPlatform()
